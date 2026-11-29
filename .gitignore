@@ -1,0 +1,29 @@
+# Foundry dependencies and generated artifacts
+/lib/
+/out/
+/cache/
+/broadcast/
+/keystores/
+
+# Local secrets
+.env
+.env.*
+
+# Node and frontend artifacts
+/web/node_modules/
+/web/dist/
+/web/test-results/
+/web/playwright-report/
+/web/.vite/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Agent-local development instructions
+/AGENTS.md

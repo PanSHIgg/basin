@@ -1,0 +1,49 @@
+{
+  "chainId": 10143,
+  "chainName": "Monad Testnet",
+  "rpcUrl": "https://testnet-rpc.monad.xyz",
+  "explorer": "https://testnet.monadscan.com",
+  "nativeCurrency": {
+    "name": "MON",
+    "symbol": "MON",
+    "decimals": 18
+  },
+  "router": "0xe8A4e110FebfDe40600fcfa3Cad24a2FaE77e7a8",
+  "factory": "0x2a3D94388BedDe90992d73c49E079209E4137782",
+  "markets": [
+    {
+      "id": "wmon-mockusd",
+      "label": "WMON / MockUSD",
+      "pair": "0x5f3cE5b5274d15d16e33CEBAF9D6f94Ff924FCA6",
+      "tokens": [
+        {
+          "symbol": "WMON",
+          "address": "0xFb8bf4c1CC7a94c73D209a149eA2AbEa852BC541",
+          "wrappedNative": true
+        },
+        {
+          "symbol": "MockUSD",
+          "address": "0x9598Df2b966A0E64cA788A84149356010164C4ea",
+          "faucet": true
+        }
+      ]
+    },
+    {
+      "id": "tokena-tokenb",
+      "label": "TokenA / TokenB",
+      "pair": "0xc3D9E324b281E7321f974fCf2D615565611C8538",
+      "tokens": [
+        {
+          "symbol": "TokenA",
+          "address": "0xe02b6500041E3Fc0B97c7d2B958083C0825ee2fB",
+          "faucet": true
+        },
+        {
+          "symbol": "TokenB",
+          "address": "0xFa1a9022670da21B2D192eF1F270Bd485bfeAde4",
+          "faucet": true
+        }
+      ]
+    }
+  ]
+}
