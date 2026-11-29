@@ -6,6 +6,16 @@ The Solidity implementation is independently written and uses Uniswap V2 only as
 
 > Demo project only. It is not audited, and MockUSD, TokenA, and TokenB have no real value.
 
+## Interface Preview
+
+![WMON / MockUSD swap interface](assets/desktop-wmon-mockusd.png)
+
+![TokenA / TokenB market](assets/desktop-tokena-tokenb.png)
+
+<p align="center">
+  <img src="assets/mobile-wallet-flow.png" width="390" alt="Mobile wallet and swap layout" />
+</p>
+
 ## Live Monad Testnet Deployment
 
 Network: Monad Testnet, chain ID `10143`
